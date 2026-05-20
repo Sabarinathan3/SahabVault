@@ -1,0 +1,77 @@
+{
+  "auth": {
+    "welcome": "Sahab Vault",
+    "subtitle": "Zero-knowledge secure document storage",
+    "email": "Email Address",
+    "password": "Password",
+    "login": "Login",
+    "create_account": "Create Account",
+    "full_name": "Full Name",
+    "country": "Residency Country",
+    "signup": "Sign Up",
+    "back_to_login": "Back to Login",
+    "errors": {
+      "email_required": "Please enter your email",
+      "password_required": "Please enter your password",
+      "name_required": "Please enter your full name"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "vault": "Vault",
+    "ai": "Assistant"
+  },
+  "dashboard": {
+    "title": "Sahab Vault Dashboard",
+    "alerts": "Expiry Alerts",
+    "emergency": "Emergency Mode",
+    "vault_health": "Vault Health",
+    "total_docs": "Total Documents",
+    "secure_storage": "AES-256 Secured",
+    "risk_overview": "Risk Overview",
+    "upcoming_expiry": "Upcoming Expiry",
+    "expires_in": "Expires in {} days",
+    "expired": "Expired {} days ago"
+  },
+  "vault": {
+    "title": "Sahab Vault",
+    "subtitle": "End-to-end encrypted and secured in the UAE.",
+    "secure_file": "Secure File",
+    "all": "All",
+    "id": "ID",
+    "passport": "Passport",
+    "visa": "Visa",
+    "other": "Other",
+    "empty_title": "No documents found",
+    "empty_subtitle": "Tap 'Secure File' to upload securely.",
+    "share": "Secure Share Link",
+    "link_expires": "Link expires after:",
+    "generate_link": "Generate Secure Link",
+    "delete_title": "Delete Document",
+    "delete_desc": "This will permanently delete the file from your vault and intelligence records."
+  },
+  "assistant": {
+    "title": "Sahab Assistant",
+    "subtitle": "Powered by your vault data",
+    "ask_hint": "Ask about your documents...",
+    "suggestion_1": "What's expiring soon?",
+    "suggestion_2": "Show my risk status",
+    "suggestion_3": "Give me a summary",
+    "suggestion_4": "How many documents?"
+  },
+  "emergency": {
+    "title": "Emergency Mode",
+    "offline_cache": "Offline Emergency Cache",
+    "sync_now": "Sync Now (Requires Network)",
+    "cached_docs": "Cached Documents"
+  },
+  "splash": {
+    "tagline": "Secure. Protect. Trust."
+  },
+  "branding": {
+    "title": "Your Secure Digital Vault",
+    "subtitle": "Store, protect, and access your important documents anytime",
+    "get_started": "Get Started",
+    "login": "Login"
+  }
+}
