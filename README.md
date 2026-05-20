@@ -278,4 +278,4 @@ Contributions to improve security, localization, and OCR capabilities are welcom
 
 ---
 
-*Made with 💙 and 🛡️ by the Sahab Vault team.*
+*Made with 💙 and 🛡️ by the KS - Sabari.*
